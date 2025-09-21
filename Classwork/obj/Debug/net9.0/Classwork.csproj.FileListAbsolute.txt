@@ -1,0 +1,28 @@
+C:\Работы студентов\Lab_4\Classwork\bin\Debug\net9.0\Classwork.exe
+C:\Работы студентов\Lab_4\Classwork\bin\Debug\net9.0\Classwork.deps.json
+C:\Работы студентов\Lab_4\Classwork\bin\Debug\net9.0\Classwork.runtimeconfig.json
+C:\Работы студентов\Lab_4\Classwork\bin\Debug\net9.0\Classwork.dll
+C:\Работы студентов\Lab_4\Classwork\bin\Debug\net9.0\Classwork.pdb
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.AssemblyInfoInputs.cache
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.AssemblyInfo.cs
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.csproj.CoreCompileInputs.cache
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.dll
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\refint\Classwork.dll
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.pdb
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\Classwork.genruntimeconfig.cache
+C:\Работы студентов\Lab_4\Classwork\obj\Debug\net9.0\ref\Classwork.dll
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\bin\Debug\net9.0\Classwork.exe
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\bin\Debug\net9.0\Classwork.deps.json
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\bin\Debug\net9.0\Classwork.runtimeconfig.json
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\bin\Debug\net9.0\Classwork.dll
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\bin\Debug\net9.0\Classwork.pdb
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.AssemblyInfoInputs.cache
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.AssemblyInfo.cs
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.csproj.CoreCompileInputs.cache
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.dll
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\refint\Classwork.dll
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.pdb
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\Classwork.genruntimeconfig.cache
+C:\Users\schma\Desktop\VSCODE\Lab_4\Classwork\obj\Debug\net9.0\ref\Classwork.dll
